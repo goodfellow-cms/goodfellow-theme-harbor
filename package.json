@@ -26,7 +26,9 @@
     "@goodfellow-cms/core": { "optional": true }
   },
   "overrides": {
-    "@puckeditor/core": { "happy-dom": "^21.0.4" }
+    "@puckeditor/core": { "happy-dom": "^21.0.4" },
+    "cacache": { "glob": "^14.0.6" },
+    "@tufjs/models": { "minimatch": "^11.0.8" }
   },
   "devDependencies": {
     "@changesets/cli": "3.1.0",
