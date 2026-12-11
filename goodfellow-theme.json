@@ -12,8 +12,8 @@
       "secondaryForeground": "#1c2b39",
       "muted": "#f2ede4",
       "mutedForeground": "#55606d",
-      "accent": "#f6e2d6",
-      "accentForeground": "#7a2e1a",
+      "accent": "#dcebe8",
+      "accentForeground": "#184a45",
       "border": "#e3dacd"
     },
     "darkColors": {
@@ -25,8 +25,8 @@
       "secondaryForeground": "#e8edf1",
       "muted": "#172430",
       "mutedForeground": "#a6b3bf",
-      "accent": "#3b2a23",
-      "accentForeground": "#f4cdb9",
+      "accent": "#1d3338",
+      "accentForeground": "#c3e3de",
       "border": "#2a3947"
     },
     "fonts": {
@@ -44,13 +44,13 @@
     "parts": {
       "gf-heading": "text-balance tracking-tight",
       "gf-text": "text-pretty",
-      "gf-button": "rounded-full px-6 font-semibold tracking-wide",
+      "gf-button": "rounded-full px-6 font-semibold",
       "gf-menu-link": "rounded-full",
       "gf-site-brand-name": "tracking-tight",
-      "gf-card": "rounded-xl shadow-sm transition-shadow hover:shadow-md",
+      "gf-card": "rounded-xl shadow-xs",
       "gf-card-title": "font-heading text-xl",
-      "gf-card-date": "text-xs font-semibold uppercase tracking-wider",
-      "gf-list-item-date": "text-xs font-semibold uppercase tracking-wider",
+      "gf-card-date": "text-xs font-medium tabular-nums",
+      "gf-list-item-date": "text-xs font-medium tabular-nums",
       "gf-collection-list-heading": "tracking-tight",
       "gf-calendar-day-heading": "tracking-tight",
       "gf-page-link": "rounded-full",

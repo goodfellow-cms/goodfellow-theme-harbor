@@ -53,12 +53,39 @@
                     }
                   },
                   {
-                    "type": "Menu",
+                    "type": "Flex",
                     "props": {
-                      "id": "Menu-harbor-footer",
-                      "className": "text-sm",
-                      "menu": "footer",
-                      "orientation": "horizontal"
+                      "id": "Flex-harbor-footer-right",
+                      "align": "center",
+                      "className": "",
+                      "direction": "row",
+                      "gap": "md",
+                      "items": [
+                        {
+                          "type": "Menu",
+                          "props": {
+                            "id": "Menu-harbor-footer",
+                            "className": "text-sm",
+                            "menu": "footer",
+                            "orientation": "horizontal"
+                          }
+                        },
+                        {
+                          "type": "DarkModeSwitch",
+                          "props": {
+                            "id": "DarkModeSwitch-harbor-footer",
+                            "className": "",
+                            "darkLabel": "Dark",
+                            "display": "switch",
+                            "label": "Dark mode",
+                            "labels": "hide",
+                            "lightLabel": "Light",
+                            "systemLabel": "Follow my computer"
+                          }
+                        }
+                      ],
+                      "justify": "start",
+                      "wrap": true
                     }
                   }
                 ],
