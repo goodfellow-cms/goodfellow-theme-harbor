@@ -31,7 +31,7 @@
     "@tufjs/models": { "minimatch": "^11.0.8" }
   },
   "devDependencies": {
-    "@changesets/cli": "3.1.0",
+    "@changesets/cli": "3.2.0",
     "@goodfellow-cms/blocks": "^0.17.0",
     "@goodfellow-cms/core": "^0.17.0",
     "@goodfellow-cms/react": "^0.17.0"
