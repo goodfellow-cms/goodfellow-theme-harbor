@@ -31,9 +31,12 @@
                     "type": "Menu",
                     "props": {
                       "id": "Menu-harbor-header",
+                      "buttonLabel": "Menu",
                       "className": "",
                       "menu": "main",
-                      "orientation": "horizontal"
+                      "menuButton": "lg",
+                      "orientation": "horizontal",
+                      "submenuLabel": "More under {label}"
                     }
                   }
                 ],
