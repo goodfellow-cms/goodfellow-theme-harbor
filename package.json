@@ -32,8 +32,8 @@
   },
   "devDependencies": {
     "@changesets/cli": "3.2.0",
-    "@goodfellow-cms/blocks": "^0.17.0",
-    "@goodfellow-cms/core": "^0.17.0",
-    "@goodfellow-cms/react": "^0.17.0"
+    "@goodfellow-cms/blocks": "^0.18.0",
+    "@goodfellow-cms/core": "^0.18.0",
+    "@goodfellow-cms/react": "^0.18.0"
   }
 }
