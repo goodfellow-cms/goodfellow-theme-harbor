@@ -11,6 +11,11 @@
   z-index: 20;
 }
 
+/* So a heading a link goes to, or what the keyboard moves to, stops below the header rather than behind it. */
+html {
+  scroll-padding-top: 6.5rem;
+}
+
 ::selection {
   background: color-mix(in oklab, var(--primary) 22%, transparent);
 }

@@ -58,3 +58,20 @@ test("gives classes only to parts built-in blocks have", () => {
   const unknown = Object.keys(manifest.theme.parts ?? {}).filter((name) => !known.has(name));
   assert.deepEqual(unknown, []);
 });
+
+test("keeps its header short on small screens, and pages' headings clear of it", () => {
+  const menus = [];
+  const visit = (value) => {
+    if (!value || typeof value !== "object") return;
+    if (value.type === "Menu") menus.push(value.props);
+    for (const inner of Object.values(value)) visit(inner);
+  };
+  visit(theme.header);
+  assert.deepEqual(
+    menus.map(({ menuButton, buttonLabel }) => ({ menuButton, buttonLabel })),
+    [{ menuButton: "lg", buttonLabel: "Menu" }],
+  );
+  // The header stays in view, so without this, links to a heading would put it behind the header.
+  assert.match(theme.css, /\.gf-header \{[^}]*position: sticky/);
+  assert.match(theme.css, /html \{[^}]*scroll-padding-top: [\d.]+rem/);
+});
