@@ -73,5 +73,7 @@ test("keeps its header short on small screens, and pages' headings clear of it",
   );
   // The header stays in view, so without this, links to a heading would put it behind the header.
   assert.match(theme.css, /\.gf-header \{[^}]*position: sticky/);
-  assert.match(theme.css, /html \{[^}]*scroll-padding-top: [\d.]+rem/);
+  assert.match(theme.css, /html \{[^}]*scroll-padding-top: 6\.5rem;/);
+  // Nor would scrolling the page reach the end of a long menu.
+  assert.match(theme.css, /\.gf-menu-panel \{[^}]*max-height: calc\(100dvh - 6\.5rem\);\s*overflow-y: auto;/);
 });

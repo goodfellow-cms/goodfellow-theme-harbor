@@ -16,6 +16,13 @@ html {
   scroll-padding-top: 6.5rem;
 }
 
+/* The menu button's links scroll where they're longer than the screen, since scrolling the page leaves them behind. */
+.gf-menu-panel {
+  max-height: calc(100dvh - 6.5rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
 ::selection {
   background: color-mix(in oklab, var(--primary) 22%, transparent);
 }
